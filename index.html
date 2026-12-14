@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f6f5ef"><title>وِصال — مساحتك بين الناس</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app"><aside class="side"><a class="brand" href="#"><span class="brand-mark">و</span> وِصال<span>.</span></a><nav class="nav"><button class="active" data-view="home"><span class="ico">⌂</span>الرئيسية</button><button data-view="profile"><span class="ico">♙</span>ملفي الشخصي</button><button data-view="password"><span class="ico">⌑</span>تغيير كلمة المرور</button><button data-view="login" id="nav-auth"><span class="ico">↪</span>تسجيل الدخول</button><button class="compose" data-view="compose"><span>＋</span> منشور جديد</button></nav><div class="user-mini" id="user-mini"><div class="avatar sm" id="mini-avatar">و</div><div><strong id="mini-name">أهلًا بيك</strong><small id="mini-email">سجّل دخولك وابدأ</small></div><button id="logout" class="dots hidden" title="تسجيل الخروج">↪</button></div></aside>
+<main class="feed"><header class="topline"><div><h1 id="page-title">الرئيسية</h1><p id="page-subtitle">حكايات جديدة من مجتمعك</p></div><div class="top-actions"><button class="icon-btn" title="تحديث" id="refresh">↻</button></div></header><div id="content"><div class="loader">لحظة واحدة...</div></div></main>
+<aside class="right"><input class="search" id="search" placeholder="⌕　ابحث في المنشورات"><div class="side-card welcome"><small>نسخة توضيحية</small><h3>محتوى تجريبي للتجربة والتصفح.</h3><button data-view="compose">شارك حكايتك ←</button></div><div class="foot">المنشورات والأسماء هنا أمثلة تجريبية،<br>وليست حسابات أشخاص حقيقيين.</div></aside></div>
+<nav class="mobile-nav"><button class="active" data-view="home">⌂</button><button data-view="profile">♙</button><button data-view="compose">＋</button><button data-view="password">⚙</button><button data-view="login">↪</button></nav>
+<div id="modal-root"></div><div id="toast" class="toast hidden"></div>
+<script src="app.js" defer></script></body></html>
